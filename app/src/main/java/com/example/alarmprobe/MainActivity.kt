@@ -83,7 +83,7 @@ class MainActivity : AppCompatActivity() {
                     var idx = 0
                     while (cursor.moveToNext() && idx < limit) {
                         val row = (0 until cursor.columnCount).joinToString("; ") { c ->
-                            "${cursor.columnName(c)}=${cursor.getString(c)}"
+                            "${cursor.getColumnName(c)}=${cursor.getString(c)}"
                         }
                         sb.appendLine("    row[$idx]: $row")
                         idx++
